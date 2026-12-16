@@ -211,3 +211,7 @@ footer .ai-note{flex-basis:100%;font-size:13px}
 .f-check,label.check{display:flex;gap:10px;align-items:center;font-weight:600;font-size:16px;cursor:pointer}
 label.check input{width:20px;height:20px;accent-color:var(--acc);margin:0}
 .me .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+.head.tiivis{margin-bottom:0}
+.head .wide{margin-top:12px}
+#mikko-otsikko{font-size:clamp(28px,3.6vw,40px);font-weight:800}
+.doc .vali{margin-top:24px}
